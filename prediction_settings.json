@@ -1,0 +1,8 @@
+{
+  "predictor_count": 5000,
+  "front_count": 3,
+  "back_count": 1,
+  "min_streak_front": 4,
+  "min_streak_back": 2,
+  "predict_periods": 30
+}
